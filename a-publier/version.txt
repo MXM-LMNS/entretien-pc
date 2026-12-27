@@ -1,22 +1,29 @@
-﻿version: 1.0.6
+﻿version: 1.0.7
 fichier: https://github.com/MXM-LMNS/entretien-pc/releases/latest/download/Installer-Entretien-PC.exe
-empreinte: 6115D1D585D1E2F00F4F56AA432B8083F1A29834D5D804B152629A3DBE3A158F
-signature: saGQz8St7HJT9xK7am0jNQfa/gn+EYyIlNjURnXXcKp+Qjt/TU09a9S0pC2Fo79dP7hbd9x6TLfHC5h1oMqCMJyEsMn+PDskiL6zNVXIF4gL06eoL4+knMhczhFg2Iu3iVMweTT/PzdwLmOg6fwZmbMqy42R9w1zPHQo6ilVVAJW6D7kVHXfmz/06L8xxjisjX5Ajbw50wU8WG7C58mVjPXKcsGL1YLeOSAngQwuyjmnedY0awfUEt9ZXYqz9bSlifEB3eRwlSXdgNtAxxVoquKeYtSouov0p8TByWgl+KwYDCajUg7iyfhpPzOmq273iCPtM+vS1BjR0SsYlSOAZGiwSolNGk7fweJ39N7/wl7lYR8TXk7eYGpjKyjYJPh2+E9oKAd05QRarkonM5M7Ifmc+6QU/X0G7isfWpuAnt1ufvqQMc/J4ahNcAMo2QJH4kYR5oq471IujlvelNPlShQLFrq6e08MFVYCPzPKx6SqlNRk0xLNB/O7ZGDHoNbJ
+empreinte: 33F04A248F85087EFF7418F4EB57A2963500122078DC606C59BB67C1F0562CB3
+signature: lLddA9GnqIPJF1M/fJ0lMo/lChrqraz2VkL4xmBKB7G1GH5K49oeZnHI5H24KcasHrOQPuunFoi7FgiFn0LsIf807uYUMtryJ7mV20zWHuQjWnwLHmBA4VC1lpzpJ4kN+rwLQytE4C6Pa4oz3olNCO9RNJVuEOUXeWoo1nv5ycfFgeZp2rksATwjApe/j+vmvOSX08upk+LF9IHcjNzJZhhYPzBDMjdcnsxZ0y6Z13IR5Vn6HBr5Xiggi9fPcOr0SySMSbuaQjTUF2s7iyVFDLOpEoST3tCGef2ieE6/YfFoNSdd31I6TTyjoVKoMqpBoUpFsr5UY/x5sLL6LXi1C8GH1XXokMPrCqyK6O6v9Sef7dyni6cHwzWT+SEtxBvvhCFhPym6rYd012dtbD1CBRVn6yg00+miLFkNVsecTNoUprdKlJ18/ds85MONUbjk/pwvIpV+I14uQF7+frV9npgWH7QiwxiRFhQco8O8t5cAMtl6Bp1Eg8CRPhfw9P1e
+
+Version 1.0.7
+Améliorations
+- Une notification prévient quand une nouvelle version est disponible, même sans ouvrir le programme, puis une petite carte en bas à droite propose de l'installer. La notification se coupe dans « Mises à jour ».
+- Les pages glissent légèrement de côté, en fondu, et une lumière douce passe de temps en temps sur le menu. Rien ne bouge si les animations sont coupées dans Windows.
+- L'installation est comptée dès qu'elle se termine, avec un numéro anonyme et la version. Ce comptage se coupe dans « Idées et journal ».
+- Les textes du programme sont maintenant impersonnels.
 
 Version 1.0.6
 Améliorations
-- Quand un éditeur a retiré le fichier d'une mise à jour, le programme ne réessaie plus chaque jour. Il attend la version suivante, et tu peux réessayer toi-même.
+- Quand un éditeur a retiré le fichier d'une mise à jour, le programme ne réessaie plus chaque jour. Il attend la version suivante, et un bouton permet de réessayer.
 
 Version 1.0.5
 Améliorations
 - Une idée peut être envoyée directement à MXM-LMNS.
-- Une erreur peut être envoyée, seulement si tu es d'accord. Le contenu est montré avant.
-- Une case permet de compter ce PC de façon anonyme, pour savoir combien sont à jour. Tu peux la décocher.
+- Une erreur peut être envoyée, seulement avec un accord. Le contenu est montré avant.
+- Une case permet de compter ce PC de façon anonyme, pour savoir combien sont à jour. Elle peut être décochée.
 - Le journal peut être envoyé à MXM-LMNS en cas de problème. Le contenu est montré avant.
 - Les envois sont limités chaque jour : 5 demandes, 10 rapports d'erreur et 2 journaux.
-- La page Pilotes ne lit plus les réglages d'un autre logiciel de pilotes. Tes choix faits ici sont gardés.
+- La page Pilotes ne lit plus les réglages d'un autre logiciel de pilotes. Les choix faits ici sont gardés.
 Corrections
-- Le journal masque mieux ton nom et celui du PC, même écrits avec des tirets bas.
+- Le journal masque mieux le nom de l'utilisateur et celui du PC, même écrits avec des tirets bas.
 
 Version 1.0.4
 Améliorations
