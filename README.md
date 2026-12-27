@@ -1,3 +1,5 @@
+<img src="images/icone-entretien-pc.svg" alt="Icône d'Entretien PC" width="128">
+
 # Entretien PC
 
 Un programme pour garder un ordinateur Windows propre, à jour et rapide. Prévu pour Windows 10 et 11.
