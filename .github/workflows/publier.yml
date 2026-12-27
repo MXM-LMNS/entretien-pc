@@ -27,8 +27,20 @@ jobs:
           [ "$(champ fichier)" = "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/$exe" ] || arret "version.txt donne une autre adresse"
           [ "$(champ empreinte | tr A-F a-f)" = "$(sha256sum "$exe" | cut -d' ' -f1)" ] || arret "L'installateur ne correspond pas à version.txt"
           derniere=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName | tr -d v)
-          [ "$version" != "$derniere" ] && [ "$(printf '%s\n' "$version" "$derniere" | sort -V | tail -1)" = "$version" ] || arret "La $version n'est pas plus récente que la $derniere"
+          # Même version déjà en ligne : seules les nouveautés peuvent changer, jamais l'installateur.
+          if [ "$version" = "$derniere" ]; then
+            gh release download "v$version" --repo "$GITHUB_REPOSITORY" --pattern "$exe" --dir "$RUNNER_TEMP/enligne"
+            cmp -s "$exe" "$RUNNER_TEMP/enligne/$exe" || arret "La $version est déjà en ligne avec un autre installateur : change le numéro"
+          elif [ "$(printf '%s\n' "$version" "$derniere" | sort -V | tail -1)" != "$version" ]; then
+            arret "La $version n'est pas plus récente que la $derniere"
+          fi
           awk -v t="Version $version" '$0==t{p=1;next} p&&/^Version [0-9]/{exit} p' "$RUNNER_TEMP/v.txt" > "$RUNNER_TEMP/notes.md"
           [ -s "$RUNNER_TEMP/notes.md" ] || arret "Aucune nouveauté indiquée pour la $version"
+          if [ "$version" = "$derniere" ]; then
+            gh release upload "v$version" version.txt --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit "v$version" --repo "$GITHUB_REPOSITORY" --notes-file "$RUNNER_TEMP/notes.md"
+            echo "Nouveautés de la version $version corrigées" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           gh release create "v$version" "$exe" version.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Entretien PC $version" --notes-file "$RUNNER_TEMP/notes.md" --latest
           echo "Version $version publiée" >> "$GITHUB_STEP_SUMMARY"
