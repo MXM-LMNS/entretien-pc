@@ -2,14 +2,15 @@
 
 # Entretien PC
 
-Un programme pour garder un ordinateur Windows propre, à jour et rapide. Prévu pour Windows 10 et 11.
+Un programme pour garder un ordinateur Windows propre, à jour et rapide. Prévu pour Windows 10 et 11. Il s'affiche en français, anglais, espagnol, italien, néerlandais ou allemand.
 
 [Télécharger la dernière version](https://github.com/MXM-LMNS/entretien-pc/releases/latest/download/Installer-Entretien-PC.exe)
 
 ## Installer
 
 1. Double-cliquer sur le fichier téléchargé.
-2. Répondre Oui à Windows, puis cliquer sur Installer.
+2. Répondre Oui à Windows, puis choisir la langue.
+3. Cliquer sur Installer.
 
 Windows peut afficher « Windows a protégé votre ordinateur », car le programme n'est pas signé par un éditeur reconnu. Si le fichier vient bien de cette page, cliquer sur Informations complémentaires, puis sur Exécuter quand même.
 
