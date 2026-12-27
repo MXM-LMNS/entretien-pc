@@ -1,0 +1,36 @@
+﻿version: 1.0.5
+fichier: https://github.com/MXM-LMNS/entretien-pc/releases/latest/download/Installer-Entretien-PC.exe
+empreinte: 2783F633D0A4B22CAAA14BF69C388E677EA42E5758FC20A9FDFE141F51D747E0
+signature: lNQqeS1LPkrXzYt/Bmz5A7a8x0LT5hYkkpjDvMdKkAdAUXspolCuEWFCkfF+FOw7NhsznCsgWYvzHXCNJgczy5+CZS/y0rQBI6lpYUUVXbAtOlLoJ7e9U7jvqP2wyn+FxVIHMR0ys3AL+t/4t57hdxbmFrA6kb3bIh8XdMN/PEFfTt4orXYO1k2ePqLrDUebbDlyw8i+p0xrdMOK7Bh2uDYa+ak4rgIWOVbjM7XM0Be+1jKzh+O7OKycHM00OpoKGpowx7pQLaLcOB+Y0ShkCGKZWeeV6C1yF+KX2y0UDgdrZaAAwMDecEXUUzQOE+Gfu2X+82LN/Zh5Q8mc5+G3W3chmi1HqpaCaLYOuAHVUcMUYgmNEUbDqGvK6TDPOKT1kufCeCkUs+W3BxnQ4X39krf4bZXr6mT7xRVfEE2EQoCi1orqehGExgcGRAMwEoda4pvt7+9qMxhv2Jo1+Fnd2XgwNSlLL0sEuu6dCD4ObTVvaqQKvWeWOeeBQ+RBCz/I
+
+Version 1.0.5
+Améliorations
+- Une idée peut être envoyée directement à MXM-LMNS.
+- Une erreur peut être envoyée, seulement si tu es d'accord. Le contenu est montré avant.
+- Une case permet de compter ce PC de façon anonyme, pour savoir combien sont à jour. Tu peux la décocher.
+- Le journal peut être envoyé à MXM-LMNS en cas de problème. Le contenu est montré avant.
+- Les envois sont limités chaque jour : 5 demandes, 10 rapports d'erreur et 2 journaux.
+- La page Pilotes ne lit plus les réglages d'un autre logiciel de pilotes. Tes choix faits ici sont gardés.
+Corrections
+- Le journal masque mieux ton nom et celui du PC, même écrits avec des tirets bas.
+
+Version 1.0.4
+Améliorations
+- Les prochaines mises à jour arrivent par GitHub.
+- Le nom affiché du concepteur devient MXM-LMNS.
+
+Version 1.0.3
+Version d'essai
+- Elle sert à essayer la mise à jour du programme par internet. Rien d'autre ne change.
+
+Version 1.0.2
+Améliorations
+- Le programme annonce lui-même ses nouvelles versions, avec la liste des changements.
+- Il ne télécharge et n'installe qu'un fichier signé par son concepteur.
+
+Version 1.0.1
+Améliorations
+- Une case à l'installation permet d'afficher ou non la barre volante.
+Corrections
+- La mise à jour de winget n'arrête plus les mises à jour suivantes.
+- La page Pilotes marche aussi quand un autre logiciel de pilotes est installé sans pilote désactivé.
