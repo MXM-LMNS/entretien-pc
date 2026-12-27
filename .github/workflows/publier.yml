@@ -1,0 +1,34 @@
+# Publie la version déposée dans « a-publier ». Ne part que sur un clic : Actions, Publier la version, Run workflow.
+name: Publier la version
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: publier
+jobs:
+  publier:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Contrôler et publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          arret() { echo "::error::$1"; exit 1; }
+          git clone -q --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY" depot && cd depot
+          [ "$(git rev-parse HEAD)" = "$GITHUB_SHA" ] || arret "Le dépôt vient de changer, relance"
+          cd a-publier 2>/dev/null || arret "Aucune version déposée dans a-publier"
+          exe=Installer-Entretien-PC.exe
+          [ -f "$exe" ] && [ -f version.txt ] || arret "Il manque $exe ou version.txt"
+          sed '1s/^\xEF\xBB\xBF//; s/\r$//' version.txt > "$RUNNER_TEMP/v.txt"
+          champ() { sed -n "s/^$1: //p;/^$/q" "$RUNNER_TEMP/v.txt"; }
+          version=$(champ version)
+          [[ $version =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || arret "Numéro de version illisible"
+          [ "$(champ fichier)" = "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/$exe" ] || arret "version.txt donne une autre adresse"
+          [ "$(champ empreinte | tr A-F a-f)" = "$(sha256sum "$exe" | cut -d' ' -f1)" ] || arret "L'installateur ne correspond pas à version.txt"
+          derniere=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName | tr -d v)
+          [ "$version" != "$derniere" ] && [ "$(printf '%s\n' "$version" "$derniere" | sort -V | tail -1)" = "$version" ] || arret "La $version n'est pas plus récente que la $derniere"
+          awk -v t="Version $version" '$0==t{p=1;next} p&&/^Version [0-9]/{exit} p' "$RUNNER_TEMP/v.txt" > "$RUNNER_TEMP/notes.md"
+          [ -s "$RUNNER_TEMP/notes.md" ] || arret "Aucune nouveauté indiquée pour la $version"
+          gh release create "v$version" "$exe" version.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Entretien PC $version" --notes-file "$RUNNER_TEMP/notes.md" --latest
+          echo "Version $version publiée" >> "$GITHUB_STEP_SUMMARY"
