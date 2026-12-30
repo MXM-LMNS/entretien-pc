@@ -6,6 +6,8 @@
 
 <p align="center">Windows 10 et 11. En français, anglais, espagnol, italien, néerlandais et allemand.</p>
 
+<p align="center"><a href="https://mxm-lmns.github.io/entretien-pc/">Page de téléchargement dans les six langues</a></p>
+
 ## Installer
 
 1. Double-cliquer sur le fichier téléchargé.
