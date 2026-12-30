@@ -37,7 +37,7 @@ De dienst wordt gehost door Cloudflare. Ideeën, fouten en logboeken worden tick
 
 ## Van mening veranderen en rechten uitoefenen
 
-De toestemming voor de telling en het automatisch verzenden van fouten kunnen op elk moment worden gewijzigd in ‘Ideeën en logboek’. De telling uitvinken wist ook het nummer dat de dienst bewaart.
+De toestemming voor de telling en het automatisch verzenden van fouten kunnen op elk moment worden gewijzigd in ‘Instellingen en hulp’. De telling uitvinken wist ook het nummer dat de dienst bewaart.
 
 Het is mogelijk om gegevens te laten inzien, verbeteren, ontvangen of wissen, of het gebruik ervan te laten beperken, door te schrijven naar het contact hierboven. Voor een idee, een fout of een logboek kan het worden teruggevonden met de datum van verzending en enkele woorden van de tekst, want er is geen naam aan gekoppeld.
 

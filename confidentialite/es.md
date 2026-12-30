@@ -37,7 +37,7 @@ El servicio está alojado en Cloudflare. Las ideas, los errores y los registros 
 
 ## Cambiar de opinión y ejercer los derechos
 
-El consentimiento para el recuento y el envío automático de errores se pueden cambiar en cualquier momento en «Ideas y registro». Desmarcar el recuento borra también el número guardado por el servicio.
+El consentimiento para el recuento y el envío automático de errores se pueden cambiar en cualquier momento en «Ajustes y ayuda». Desmarcar el recuento borra también el número guardado por el servicio.
 
 Es posible pedir ver, corregir, recibir o borrar datos, o limitar su uso, escribiendo al contacto indicado arriba. Para una idea, un error o un registro, la fecha del envío y algunas palabras del texto permiten encontrarlo, porque ningún nombre está vinculado a él.
 

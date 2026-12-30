@@ -37,7 +37,7 @@ Der Dienst wird von Cloudflare gehostet. Ideen, Fehler und Protokolle werden zu 
 
 ## Auswahl ändern und Rechte ausüben
 
-Die Einwilligung für die Zählung und das automatische Senden von Fehlern können jederzeit unter „Ideen und Protokoll“ geändert werden. Wird die Zählung abgewählt, wird auch die beim Dienst gespeicherte Nummer gelöscht.
+Die Einwilligung für die Zählung und das automatische Senden von Fehlern können jederzeit unter „Einstellungen und Hilfe“ geändert werden. Wird die Zählung abgewählt, wird auch die beim Dienst gespeicherte Nummer gelöscht.
 
 Über den oben genannten Kontakt kann verlangt werden, Daten einzusehen, zu berichtigen, zu erhalten oder zu löschen oder ihre Verwendung einzuschränken. Eine Idee, ein Fehler oder ein Protokoll lässt sich mit dem Datum der Übermittlung und einigen Worten des Textes finden, denn kein Name ist damit verknüpft.
 

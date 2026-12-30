@@ -37,7 +37,7 @@ Le service est hébergé par Cloudflare. Les idées, les erreurs et les journaux
 
 ## Changer d'avis et exercer ses droits
 
-L'accord pour le comptage et l'envoi automatique des erreurs se changent à tout moment dans « Idées et journal ». Décocher le comptage efface aussi le numéro gardé par le service.
+L'accord pour le comptage et l'envoi automatique des erreurs se changent à tout moment dans « Réglages et aide ». Décocher le comptage efface aussi le numéro gardé par le service.
 
 Il est possible de demander à voir, corriger, recevoir ou effacer des données, ou à limiter leur utilisation, en écrivant au contact ci-dessus. Pour une idée, une erreur ou un journal, la date de l'envoi et quelques mots du texte permettent de le retrouver, car aucun nom n'y est lié.
 

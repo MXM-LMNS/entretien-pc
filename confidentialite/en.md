@@ -37,7 +37,7 @@ The service is hosted by Cloudflare. Ideas, errors and logs become tickets in a 
 
 ## Changing the choice and exercising rights
 
-Consent for the count and for automatic error reports can be changed at any time in "Ideas and log". Unticking the count also erases the number held by the service.
+Consent for the count and for automatic error reports can be changed at any time in "Settings and help". Unticking the count also erases the number held by the service.
 
 It is possible to ask to see, correct, receive or erase data, or to restrict its use, by writing to the contact above. For an idea, an error or a log, the date it was sent and a few words of the text make it possible to find it, because no name is linked to it.
 

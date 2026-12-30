@@ -37,7 +37,7 @@ Il servizio è ospitato da Cloudflare. Le idee, gli errori e i registri diventan
 
 ## Cambiare idea ed esercitare i diritti
 
-Il consenso per il conteggio e l'invio automatico degli errori si possono cambiare in qualsiasi momento in «Idee e registro». Deselezionare il conteggio cancella anche il numero conservato dal servizio.
+Il consenso per il conteggio e l'invio automatico degli errori si possono cambiare in qualsiasi momento in «Impostazioni e aiuto». Deselezionare il conteggio cancella anche il numero conservato dal servizio.
 
 È possibile chiedere di vedere, correggere, ricevere o cancellare dei dati, o di limitarne l'uso, scrivendo al contatto qui sopra. Per un'idea, un errore o un registro, la data dell'invio e alcune parole del testo permettono di ritrovarlo, perché nessun nome vi è collegato.
 
