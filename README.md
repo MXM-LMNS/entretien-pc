@@ -1,10 +1,10 @@
-<img src="images/icone-entretien-pc.svg" alt="Icône d'Entretien PC" width="128">
+<h1 align="center"><img src="images/entete.svg" alt="Entretien PC" width="100%"></h1>
 
-# Entretien PC
+<p align="center">Un programme gratuit pour garder un ordinateur Windows propre, à jour et rapide.</p>
 
-Un programme pour garder un ordinateur Windows propre, à jour et rapide. Prévu pour Windows 10 et 11. Il s'affiche en français, anglais, espagnol, italien, néerlandais ou allemand.
+<p align="center"><a href="https://github.com/MXM-LMNS/entretien-pc/releases/latest/download/Installer-Entretien-PC.exe"><img src="images/telecharger.svg" alt="Télécharger la dernière version pour Windows" height="54"></a></p>
 
-[Télécharger la dernière version](https://github.com/MXM-LMNS/entretien-pc/releases/latest/download/Installer-Entretien-PC.exe)
+<p align="center">Windows 10 et 11. En français, anglais, espagnol, italien, néerlandais et allemand.</p>
 
 ## Installer
 
