@@ -1,3 +1,5 @@
+<p align="center"><img src="../images/entete.svg" alt="Entretien PC" width="100%"></p>
+
 # Privacidad de Entretien PC
 
 [Français](fr.md) · [English](en.md) · Español · [Italiano](it.md) · [Nederlands](nl.md) · [Deutsch](de.md)

@@ -1,3 +1,5 @@
+<p align="center"><img src="../images/entete.svg" alt="Entretien PC" width="100%"></p>
+
 # Confidentialité d'Entretien PC
 
 Français · [English](en.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Deutsch](de.md)
